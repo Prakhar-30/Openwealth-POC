@@ -147,4 +147,3 @@ sequenceDiagram
 - **Mint function signature:** We assume `mint(address to, uint256 amount)` with the RSC callback signer granted `MINTER_ROLE`. Please confirm ABI and share role-setup steps.
 - **Correlation ID preference:** Use `depositId` (hash-derived, privacy-preserving — section 3) or pass Openwealth's `orderId` directly through events (simpler)?
 - **Reconciliation format:** We emit `MintReconciled(depositId, destTxHash)` on the relay, with `ethTxHash` recoverable from the original `DepositObserved` event. Confirm this is sufficient for Openwealth's accounting, or specify additional fields.
-- **Besu integration status:** Confirm timeline for Besu availability as a Reactive destination chain — this is the gating dependency for the destination-side callback.
