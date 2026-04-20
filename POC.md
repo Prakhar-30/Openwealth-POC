@@ -138,7 +138,7 @@ sequenceDiagram
 
 ---
 
-## 7. Questions back to Openwealth (mapping their section 4)
+## 7. Questions
 
 - **Trigger model:** We propose direct ERC-20 `Transfer` event subscription filtered on `to = DepositWallet`. No custom source contract needed. Confirm this matches Openwealth's expectations, or if deposits may arrive via a contract (e.g. Safe) that emits a different event shape.
 - **Verification model:** Fully off-chain matching in Openwealth's system, with a thin on-chain relay (`VerificationRelay`) as the only touchpoint. This keeps order data off-chain. Confirm this fits Openwealth's preference vs. a more on-chain gateway model.
